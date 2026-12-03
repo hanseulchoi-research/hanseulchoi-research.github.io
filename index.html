@@ -37,7 +37,8 @@
   header.hero { padding: 64px 0 40px; border-bottom: 1px solid var(--line); }
   .hero-grid { display: grid; grid-template-columns: 112px 1fr; gap: 28px; align-items: center; }
   .avatar { width: 112px; height: 112px; border-radius: 50%; background: var(--accent-soft); color: var(--accent);
-            display: grid; place-items: center; font: 600 34px/1 "Source Serif 4", Georgia, serif; overflow: hidden; }
+            display: grid; place-items: center; font: 600 34px/1 "Source Serif 4", Georgia, serif; overflow: hidden;
+            border: 1px solid var(--line); }
   .avatar img { width: 100%; height: 100%; object-fit: cover; }
   h1 { font: 600 40px/1.15 "Source Serif 4", Georgia, serif; margin: 0 0 6px; letter-spacing: -0.01em; }
   .role { color: var(--muted); margin: 0 0 14px; }
@@ -55,7 +56,9 @@
   .window svg { width: 100%; height: auto; display: block; }
   .window figcaption { color: var(--muted); font-size: 14px; margin-top: 10px; }
 
-  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .card .more { display: inline-block; margin-top: 10px; font-size: 14px; font-weight: 600; }
+  .t-spe { color: #b0662a; }
   .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
   .card .tag { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; margin-bottom: 6px; }
   .card p { font-size: 15px; color: var(--muted); margin: 0; }
@@ -91,7 +94,7 @@
 <header class="hero">
   <div class="wrap hero-grid">
     <!-- Photo: put photo.jpg next to this file and replace "HC" with <img src="photo.jpg" alt="Hanseul Choi"> -->
-    <div class="avatar" aria-hidden="true">HC</div>
+    <div class="avatar"><img src="photo.jpg" alt="Hanseul Choi"></div>
     <div>
       <h1>Hanseul Choi</h1>
       <p class="role">Ph.D. Candidate, Mechanical Engineering, Seoul National University<br>
@@ -172,6 +175,13 @@
       <p>A Li-sacrificial-layer process that restores Li, forms a mixed conductor, and releases the film for use as an
       anode and a Li-metal nucleation layer.</p>
     </div>
+    <div class="card">
+      <div class="tag t-spe">Contact engineering</div>
+      <h3>Polymer adhesives for LLZO</h3>
+      <p>An ultra-thin, in-situ cured polymer electrolyte that turns rigid LLZO contacts into working room-temperature
+      interfaces.</p>
+      <a class="more" href="research/spe-llzo.html">Read more →</a>
+    </div>
   </div>
 </section>
 
@@ -211,7 +221,7 @@
   <h3 style="margin-top:24px">Presentations</h3>
   <ul class="plain">
     <li>“Ultra-thin lithium-conductive adhesives via in-situ polymerization for improving electrode–electrolyte interfaces
-      in all-solid-state batteries,” KIEEME Summer Conference, 2026.</li>
+      in all-solid-state batteries,” KIEEME Summer Conference, 2026 (poster).</li>
     <li>“Interdiffusion-induced cathode–electrolyte interface instability of single-crystalline LLTO solid electrolyte,”
       MRS Fall Meeting, Boston, 2022 (oral).</li>
   </ul>
