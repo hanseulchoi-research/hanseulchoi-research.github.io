@@ -63,3 +63,10 @@ footer { padding: 28px 0 48px; color: var(--muted); font-size: 14px; }
   .stats { grid-template-columns: repeat(2, 1fr); }
   table { font-size: 14px; }
 }
+
+.eqrow { display: flex; gap: 14px; align-items: flex-end; justify-content: center; }
+.eqrow .panel img { height: 250px; width: auto; max-width: 100%; }
+@media (max-width: 720px) {
+  .eqrow { flex-direction: column; align-items: stretch; }
+  .eqrow .panel img { height: auto; width: 100%; }
+}
