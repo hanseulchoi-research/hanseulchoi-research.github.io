@@ -37,6 +37,18 @@ li { margin-bottom: 4px; }
 figure { margin: 18px 0 8px; }
 .fig { background: #fff; color: #1d1f23; border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
 .fig svg { display: block; width: 100%; height: auto; }
+.grid { display: grid; gap: 14px; align-items: end; }
+.g2 { grid-template-columns: repeat(2, 1fr); }
+.g3 { grid-template-columns: repeat(3, 1fr); }
+.panel { min-width: 0; }
+.panel img, .fig > img { display: block; width: 100%; height: auto; }
+.label { font-size: 13px; font-weight: 600; margin-bottom: 6px; color: #1d1f23; }
+.label .sub { font-weight: 400; color: #5d6470; }
+.stack > .panel + .panel { margin-top: 12px; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: #1d1f23; margin-bottom: 8px; }
+.legend i { display: inline-block; width: 14px; height: 10px; border-radius: 2px; vertical-align: middle; margin-right: 6px; }
+@media (max-width: 720px) { .g3 { grid-template-columns: 1fr; } .g2:not(.keep) { grid-template-columns: 1fr; }
+  .fig.grid[style] { grid-template-columns: 1fr !important; } }
 figcaption { font-size: 14px; color: var(--muted); margin-top: 8px; line-height: 1.5; }
 table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 8px 0 12px; }
 th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
