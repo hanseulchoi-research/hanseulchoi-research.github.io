@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free-Standing LLTO Interlayers</title>
+<meta name="description" content="A Li-sacrificial-layer process that turns LLTO reduction into a function: free-standing, Li-rich LLTO films as anode and Li-metal interlayer — Hanseul Choi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="research.css">
+</head>
+<body>
+<div class="wrap">
+  <nav><a href="../index.html#research">← Hanseul Choi · Research</a></nav>
+
+  <header>
+    <div class="kicker">Li metal · Thesis chapter 3</div>
+    <h1>Turning LLTO reduction into a function: free-standing, Li-rich films for lithium-metal anodes</h1>
+    <p class="meta">2024 – 2026 · Ph.D. research · <span class="status">Manuscript in preparation</span></p>
+    <div class="stats">
+      <div class="stat"><b>0.22 → 0.55</b><span>Li/Ti ratio after one anneal</span></div>
+      <div class="stat"><b>400 cycles</b><span>at 1C as a thin-film anode</span></div>
+      <div class="stat"><b>−0.37 → −0.24 V</b><span>Li nucleation overpotential vs. bare Cu</span></div>
+      <div class="stat"><b>300 h</b><span>plating/stripping within ±0.2 V</span></div>
+    </div>
+  </header>
+
+  <main>
+  <section>
+    <h2>Why</h2>
+    <p>Two problems from my earlier chapters point the same way. Heating LLTO drives volatile lithium out of the film,
+    and a film grown on a single-crystal substrate stays bonded to it, so it cannot be put into a cell however good it
+    is. And below about 1.7 V, LLTO in contact with lithium is reduced (Ti⁴⁺ → Ti³⁺) and conducts electrons, which is
+    normally treated simply as degradation.</p>
+    <p>But reduced, lithiated LLTO is also a mixed ionic–electronic conductor, the kind of surface that helps lithium
+    metal nucleate evenly. The question was whether the same reaction that damages LLTO at the cathode could be
+    driven on purpose at the anode side.</p>
+  </section>
+
+  <section>
+    <h2>Idea</h2>
+    <p>Deposit LLTO on top of a lithium sacrificial layer and anneal once. The single step is meant to do three jobs:
+    put back the lithium lost during processing, reduce the film into a mixed conductor, and weaken the bond to the
+    substrate so the film can be lifted off with thermal-release tape onto a copper current collector.</p>
+    <figure>
+      <div class="fig">
+        <svg viewBox="0 0 820 230" role="img" aria-labelledby="t1">
+          <title id="t1">Four steps: LLTO on a Li sacrificial layer, anneal for Li compensation and reduction, lift-off with thermal-release tape, free-standing reduced LLTO on Cu used in a Li-metal cell</title>
+          <g font-family="Inter, system-ui, sans-serif" font-size="13" fill="#1d1f23">
+            <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5d6470"/></marker></defs>
+            <g transform="translate(10,20)">
+              <text x="80" y="0" text-anchor="middle" font-weight="600">1 · Deposit</text>
+              <rect x="10" y="60" width="140" height="26" fill="#f2cf7a"/><text x="80" y="78" text-anchor="middle">LLTO</text>
+              <rect x="10" y="86" width="140" height="12" fill="#b0b8c2"/><text x="80" y="96" text-anchor="middle" font-size="10">Li sacrificial layer</text>
+              <rect x="10" y="98" width="140" height="40" fill="#6b4f7a"/><text x="80" y="123" text-anchor="middle" fill="#fff">substrate</text>
+            </g>
+            <path d="M176 100 H206" stroke="#5d6470" stroke-width="2" marker-end="url(#ar)"/>
+            <g transform="translate(215,20)">
+              <text x="80" y="0" text-anchor="middle" font-weight="600">2 · Anneal</text>
+              <text x="80" y="40" text-anchor="middle" fill="#c0392b">Li in · Ti reduced</text>
+              <rect x="10" y="60" width="140" height="30" fill="#3b5a86"/><text x="80" y="80" text-anchor="middle" fill="#fff">reduced LLTO</text>
+              <rect x="10" y="98" width="140" height="40" fill="#6b4f7a"/><text x="80" y="123" text-anchor="middle" fill="#fff">substrate</text>
+              <text x="80" y="96" text-anchor="middle" font-size="10" fill="#5d6470">weak bond</text>
+            </g>
+            <path d="M381 100 H411" stroke="#5d6470" stroke-width="2" marker-end="url(#ar)"/>
+            <g transform="translate(420,20)">
+              <text x="80" y="0" text-anchor="middle" font-weight="600">3 · Lift off</text>
+              <rect x="10" y="22" width="140" height="18" fill="#3c8c5a"/><text x="80" y="35" text-anchor="middle" fill="#fff" font-size="11">thermal-release tape</text>
+              <rect x="10" y="40" width="140" height="14" fill="#d07a3a"/><text x="80" y="51" text-anchor="middle" fill="#fff" font-size="10">Cu</text>
+              <rect x="10" y="54" width="140" height="26" fill="#3b5a86"/><text x="80" y="72" text-anchor="middle" fill="#fff">reduced LLTO</text>
+              <rect x="10" y="98" width="140" height="40" fill="#6b4f7a"/><text x="80" y="123" text-anchor="middle" fill="#fff">substrate</text>
+            </g>
+            <path d="M586 100 H616" stroke="#5d6470" stroke-width="2" marker-end="url(#ar)"/>
+            <g transform="translate(625,20)">
+              <text x="88" y="0" text-anchor="middle" font-weight="600">4 · Use in a cell</text>
+              <rect x="10" y="30" width="170" height="14" fill="#b9c3cf"/><text x="95" y="41" text-anchor="middle" font-size="10">Al collector</text>
+              <rect x="10" y="44" width="170" height="24" fill="#5b5f66"/><text x="95" y="61" text-anchor="middle" fill="#fff">cathode</text>
+              <rect x="10" y="68" width="170" height="20" fill="#e8eef4"/><text x="95" y="82" text-anchor="middle" font-size="11">electrolyte</text>
+              <rect x="10" y="88" width="170" height="14" fill="#c9ccd1"/><text x="95" y="99" text-anchor="middle" font-size="10">Li metal</text>
+              <rect x="10" y="102" width="170" height="14" fill="#3b5a86"/><text x="95" y="113" text-anchor="middle" fill="#fff" font-size="10">reduced LLTO</text>
+              <rect x="10" y="116" width="170" height="14" fill="#d07a3a"/><text x="95" y="127" text-anchor="middle" fill="#fff" font-size="10">Cu collector</text>
+            </g>
+            <text x="410" y="205" text-anchor="middle" fill="#5d6470">One anneal: compensate Li · reduce Ti into a mixed conductor · release the film</text>
+          </g>
+        </svg>
+      </div>
+      <figcaption>The Li-fusion concept, drawn schematically.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>What I did</h2>
+    <ul>
+      <li>Developed the process and tracked Li/Ti by ICP, crystallization by XRD and Ti oxidation states by XPS as a
+        function of annealing temperature and time.</li>
+      <li>Released crack-free, crystalline LLTO films about 300 nm thick onto Cu.</li>
+      <li>Tested the films as an anode (Cu/LLTO‖Li half cells: rate capability and long-term cycling) and as a lithium
+        nucleation layer on Cu (nucleation overpotential, deposit morphology by SEM, plating/stripping stability).</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Key findings</h2>
+    <h3>1 · One anneal does all three jobs</h3>
+    <p>Li/Ti rises from 0.22 to 0.55, above the nominal 0.33, so the processing loss is more than made up. Ti reduction
+    starts before crystallization, and after a short anneal at 800 °C roughly 63% of the Ti is in a reduced state while
+    perovskite peaks appear. The film comes off as a dense, smooth, crack-free layer.</p>
+
+    <h3>2 · A fast-charging thin-film anode</h3>
+    <p>Capacity grows with annealing temperature in the same order as crystallinity and Ti reduction, which points to
+    reduced crystalline LLTO as the active phase. The film delivers about 220 mAh g⁻¹ at 0.1C, keeps 80 mAh g⁻¹ at 5C
+    and recovers fully on returning to 0.1C, and cycles stably at about 130 mAh g⁻¹ for 400 cycles at 1C.</p>
+
+    <h3>3 · A better place for lithium to land</h3>
+    <p>As a thin film, LLTO alone stores too little lithium to be a practical anode. Its more useful role is as the
+    surface lithium metal grows on. On LLTO/Cu the nucleation overpotential falls from −0.37 V (bare Cu) to −0.24 V,
+    lithium deposits densely and evenly instead of in mossy clusters, and plating/stripping stays within ±0.2 V for
+    300 h. Bare Cu instead shows a steadily rising overpotential and early capacity fade, while LLTO/Cu has cycled more
+    than three times longer so far.</p>
+    <p class="note">The same reaction that degrades LLTO under a cathode becomes, when driven on purpose, a designed
+    mixed-conducting interlayer for anode-free lithium-metal cells.</p>
+  </section>
+
+  <section>
+    <h2>Output &amp; team</h2>
+    <p><strong>H. Choi</strong>, H. Kwak, S. Baek, Y. S. Lee, “Free-standing Li-rich LLTO thin films as interlayers for
+    lithium metal anodes,” manuscript in preparation.</p>
+    <p class="meta">Figures with measured data will be added after publication.</p>
+  </section>
+  <section class="next" style="border-bottom:0">
+    <a href="cathode-interface.html">← Previous: cathode/electrolyte interfaces</a>
+    <a href="spe-llzo.html">Next: polymer adhesives for LLZO →</a>
+  </section>
+  </main>
+  <footer>© 2026 Hanseul Choi</footer>
+</div>
+</body>
+</html>

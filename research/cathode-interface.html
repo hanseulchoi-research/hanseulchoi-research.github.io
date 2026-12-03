@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cathode–LLTO Interfaces</title>
+<meta name="description" content="How processing route and cathode composition set interdiffusion and interfacial resistance between LLTO and layered oxide cathodes — Hanseul Choi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="research.css">
+</head>
+<body>
+<div class="wrap">
+  <nav><a href="../index.html#research">← Hanseul Choi · Research</a></nav>
+
+  <header>
+    <div class="kicker">Interfaces · Thesis chapter 2</div>
+    <h1>What happens to LLTO beneath a layered oxide cathode</h1>
+    <p class="meta">2020 – 2026 · Ph.D. research, supported by Samsung Advanced Institute of Technology ·
+      Presented at MRS Fall Meeting 2022 (oral) · <span class="status">Manuscript in preparation</span></p>
+    <div class="stats">
+      <div class="stat"><b>5–10×</b><span>lower interfacial ASR for NMC than LCO</span></div>
+      <div class="stat"><b>~37 vs ~11 nm</b><span>Co vs. Ni/Mn mixing depth at 400 °C</span></div>
+      <div class="stat"><b>≤500 °C</b><span>annealing window for LCO/LLTO</span></div>
+      <div class="stat"><b>25–300 °C</b><span>impedance range for interfacial ASR</span></div>
+    </div>
+  </header>
+
+  <main>
+  <section>
+    <h2>Why</h2>
+    <p>Oxide all-solid-state batteries usually need the cathode and the oxide electrolyte to be heated together, in
+    co-sintering or in deposition, to make a good contact. LLTO is stable at cathode potentials, so it looks like a
+    good partner for LiCoO₂ or NMC. But electrochemical stability does not guarantee chemical stability at high
+    temperature: cations diffuse across the interface, and the layer that forms can block Li⁺.</p>
+    <p>Previous studies used polycrystalline LLTO, where bulk and grain-boundary diffusion are mixed, annealed
+    interfaces that were already formed, and did not compare cathodes under identical conditions. That left open which
+    process step, and which cathode element, actually does the damage.</p>
+  </section>
+
+  <section>
+    <h2>Idea</h2>
+    <p>Use the grain-boundary-free epitaxial LLTO from my first project as the electrolyte, grow epitaxial LCO or NMC
+    on top, and change one thing at a time: the cathode composition, and whether heat is applied during growth or
+    afterwards. To measure the interface electrically, the stack is built on conducting Nb-doped SrTiO₃, which keeps the
+    same epitaxy and serves as the bottom current collector.</p>
+    <figure>
+      <div class="fig">
+        <svg viewBox="0 0 820 250" role="img" aria-labelledby="t1">
+          <title id="t1">Through-plane model cell: Au top electrode, epitaxial LCO or NMC, epitaxial LLTO, conducting Nb:SrTiO3 substrate</title>
+          <g font-family="Inter, system-ui, sans-serif" font-size="14" fill="#1d1f23">
+            <rect x="60" y="30" width="260" height="22" fill="#d9b44a"/><text x="190" y="46" text-anchor="middle" font-weight="600">Au top electrode</text>
+            <rect x="60" y="52" width="260" height="44" fill="#9a9fa6"/><text x="190" y="79" text-anchor="middle" font-weight="600" fill="#fff">LCO or NMC (epitaxial)</text>
+            <rect x="60" y="96" width="260" height="10" fill="#c0392b" opacity="0.55"/>
+            <rect x="60" y="106" width="260" height="56" fill="#f2cf7a"/><text x="190" y="139" text-anchor="middle" font-weight="600">LLTO (epitaxial, no grain boundaries)</text>
+            <rect x="60" y="162" width="260" height="60" fill="#b9c3cf"/><text x="190" y="197" text-anchor="middle" font-weight="600">Nb:SrTiO₃ (bottom collector)</text>
+            <path d="M330 101 H370" stroke="#c0392b" stroke-width="2"/><text x="376" y="98" fill="#c0392b" font-weight="600">interface</text><text x="376" y="116" fill="#c0392b" font-weight="600">under study</text>
+            <g transform="translate(470,30)">
+              <text x="0" y="16" font-weight="600">Two variables, one at a time</text>
+              <rect x="0" y="32" width="330" height="70" rx="10" fill="#f6f8fa" stroke="#c9d3dd"/>
+              <text x="14" y="56" font-weight="600">Cathode composition</text>
+              <text x="14" y="80" fill="#5d6470">LCO vs. NMC at the same temperature</text>
+              <rect x="0" y="116" width="330" height="70" rx="10" fill="#f6f8fa" stroke="#c9d3dd"/>
+              <text x="14" y="140" font-weight="600">Thermal route</text>
+              <text x="14" y="164" fill="#5d6470">heat during growth vs. post-annealing</text>
+            </g>
+          </g>
+        </svg>
+      </div>
+      <figcaption>Model through-plane cell. Same electrolyte, same growth temperature, same geometry: only the
+      cathode or its thermal history changes.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>What I did</h2>
+    <ul>
+      <li>Established epitaxial growth of LCO(104) and NMC(104) on LLTO by pulsed laser deposition.</li>
+      <li>Prepared matched pairs: cathode grown at temperature vs. grown cold and post-annealed.</li>
+      <li>Measured the interfacial area-specific resistance (ASR) by temperature-dependent impedance spectroscopy
+        (25–300 °C), separating the LLTO bulk arc from the interfacial arc by equivalent-circuit fitting.</li>
+      <li>Tracked chemistry across the interface by XPS depth profiling (Co 2p, Ti 2p, O 1s) and ToF-SIMS, and local
+        structure by STEM-EDS, through collaborations and shared facilities.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Key findings</h2>
+    <h3>1 · The thermal route, not the peak temperature, decides the damage</h3>
+    <figure>
+      <div class="fig">
+        <svg viewBox="0 0 820 230" role="img" aria-labelledby="t2">
+          <title id="t2">Growth at temperature leaves narrow, deep, defect-mediated Co paths; post-annealing makes a wide, area-wide mixed layer</title>
+          <g font-family="Inter, system-ui, sans-serif" font-size="14" fill="#1d1f23">
+            <g transform="translate(20,10)">
+              <text x="170" y="18" text-anchor="middle" font-weight="600">Heated during growth</text>
+              <rect x="20" y="34" width="300" height="60" fill="#9a9fa6"/><text x="170" y="70" text-anchor="middle" fill="#fff" font-weight="600">cathode</text>
+              <rect x="20" y="94" width="300" height="100" fill="#f2cf7a"/><text x="170" y="180" text-anchor="middle" font-weight="600">LLTO</text>
+              <g stroke="#2f5d8a" stroke-width="3"><line x1="80" y1="94" x2="84" y2="160"/><line x1="170" y1="94" x2="166" y2="150"/><line x1="255" y1="94" x2="259" y2="165"/></g>
+              <text x="170" y="214" text-anchor="middle" fill="#5d6470">Co travels along line defects: narrow, local</text>
+            </g>
+            <g transform="translate(440,10)">
+              <text x="170" y="18" text-anchor="middle" font-weight="600">Post-annealed at 600 °C</text>
+              <rect x="20" y="34" width="300" height="60" fill="#9a9fa6"/><text x="170" y="70" text-anchor="middle" fill="#fff" font-weight="600">cathode</text>
+              <rect x="20" y="94" width="300" height="100" fill="#f2cf7a"/><text x="170" y="180" text-anchor="middle" font-weight="600">LLTO</text>
+              <rect x="20" y="78" width="300" height="56" fill="#2f5d8a" opacity="0.45"/>
+              <text x="170" y="112" text-anchor="middle" fill="#fff" font-weight="600">mixed Co–La–Ti layer</text>
+              <text x="170" y="214" text-anchor="middle" fill="#5d6470">wide, area-wide interdiffusion</text>
+            </g>
+          </g>
+        </svg>
+      </div>
+      <figcaption>Schematic of the two damage modes. Local probes (STEM) and area-averaged probes (XPS over
+      ~100 µm) see different length scales of the same chemistry.</figcaption>
+    </figure>
+    <p>Cathodes grown at 300 °C and 600 °C showed almost the same Co, La and Ti profiles despite a 300 °C difference:
+    the interface forms during growth with limited mixing, and growth at temperature leaves only narrow, defect-mediated
+    Co paths. Post-annealing a finished interface at 600 °C is different: La and Ti reach the cathode surface and Co
+    penetrates deep into LLTO, about twice as far as after growth. Annealing should therefore stay at or below
+    500 °C for LCO/LLTO.</p>
+
+    <h3>2 · NMC is far gentler on LLTO than LCO</h3>
+    <p>At the same 400 °C, Co from LCO mixes about 37 nm into LLTO, while Ni and Mn from NMC stay within about 11 nm.
+    Ti is reduced more under LCO, both at the interface and inside the LLTO, which turns that region into a mixed
+    conductor and an electron-leakage path. Electrically, the NMC/LLTO interface has 5–10 times lower ASR than LCO/LLTO
+    across 25–300 °C: the interface with deeper Co penetration and greater loss of crystallinity is the more resistive one.</p>
+    <p class="note">Practical rule from this work: in co-processed oxide cathode/electrolyte stacks, choose the cathode
+    chemistry and the order of heating steps first; the peak temperature matters less than whether a finished interface
+    is annealed again.</p>
+  </section>
+
+  <section>
+    <h2>Output &amp; team</h2>
+    <p><strong>H. Choi</strong>, H. Kwak, M. Moon, S. Han, C. S. Chang, K. Kang, J. Kim, Y. S. Lee, “Interfacial
+    reactions and cation interdiffusion between LLTO and layered oxide cathodes,” manuscript in preparation.</p>
+    <p><strong>H. Choi</strong> et al., “Interdiffusion-induced cathode–electrolyte interface instability of
+    single-crystalline LLTO solid electrolyte,” MRS Fall Meeting, Boston, 2022 (oral).</p>
+    <p class="meta">Figures with measured data will be added after publication.</p>
+  </section>
+  <section class="next" style="border-bottom:0">
+    <a href="llto-epitaxy.html">← Previous: epitaxial LLTO</a>
+    <a href="li-fusion.html">Next: free-standing LLTO →</a>
+  </section>
+  </main>
+  <footer>© 2026 Hanseul Choi</footer>
+</div>
+</body>
+</html>

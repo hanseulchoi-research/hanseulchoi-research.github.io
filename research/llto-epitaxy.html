@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Epitaxial LLTO Transport</title>
+<meta name="description" content="How crystallinity, defects and Li loss control Li-ion transport in epitaxial LLTO thin films — Hanseul Choi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="research.css">
+</head>
+<body>
+<div class="wrap">
+  <nav><a href="../index.html#research">← Hanseul Choi · Research</a></nav>
+
+  <header>
+    <div class="kicker">Transport · Thesis chapter 1</div>
+    <h1>Growth, defects and Li loss in epitaxial LLTO thin films</h1>
+    <p class="meta">2019 – 2026 · Ph.D. research, with collaborators at MIT, Yonsei University and SNU Physics ·
+      <span class="status">Manuscript under review, J. Mater. Chem. A</span></p>
+    <div class="stats">
+      <div class="stat"><b>6</b><span>deposition parameters mapped into one process window</span></div>
+      <div class="stat"><b>37% → 6%</b><span>amorphous fraction, 660 → 700 °C growth</span></div>
+      <div class="stat"><b>2–3 orders</b><span>gain in ionic conductivity on crystallization</span></div>
+      <div class="stat"><b>~10×</b><span>conductivity lost to twin domains</span></div>
+    </div>
+  </header>
+
+  <main>
+  <section>
+    <h2>Why</h2>
+    <p>Perovskite Li<sub>3x</sub>La<sub>2/3−x</sub>TiO<sub>3</sub> (LLTO) conducts lithium ions at about
+    10⁻³ S cm⁻¹ inside a grain, one of the highest values among oxides. In a sintered ceramic, though, grain
+    boundaries depleted of Li and La drag the total conductivity down to about 10⁻⁵ S cm⁻¹, and it becomes hard to tell
+    what the material itself can do.</p>
+    <p>Thin films should remove that ambiguity, but they bring a new one: at the temperatures needed to crystallize
+    LLTO, volatile lithium leaves the film. Crystallization and Li loss happen in the same step, so a better or worse
+    film could be explained by either. Earlier studies each varied one parameter or one substrate, so the two effects
+    were never separated in one well-defined film system.</p>
+  </section>
+
+  <section>
+    <h2>Idea</h2>
+    <p>Grow LLTO epitaxially on lattice-matched SrTiO₃(001) so the film has no grain boundaries at all, then use it as
+    a clean platform: change growth conditions on purpose, measure what changes in the film (crystallinity, defects,
+    Li content), and only then ask how each one moves the conductivity.</p>
+    <figure>
+      <div class="fig">
+        <svg viewBox="0 0 820 230" role="img" aria-labelledby="t1">
+          <title id="t1">From growth conditions to film structure to ionic conductivity</title>
+          <g font-family="Inter, system-ui, sans-serif" font-size="14" fill="#1d1f23">
+            <rect x="10" y="30" width="230" height="170" rx="12" fill="#eef3f8" stroke="#2f6fa8"/>
+            <text x="125" y="58" text-anchor="middle" font-weight="600" fill="#2f6fa8">Growth (PLD)</text>
+            <text x="30" y="88">Target Li excess</text><text x="30" y="110">O₂ pressure</text>
+            <text x="30" y="132">Laser fluence</text><text x="30" y="154">Target–substrate distance</text>
+            <text x="30" y="176">Repetition rate · temperature</text>
+            <rect x="295" y="30" width="230" height="170" rx="12" fill="#f1f6ef" stroke="#3c8c5a"/>
+            <text x="410" y="58" text-anchor="middle" font-weight="600" fill="#3c8c5a">Film structure</text>
+            <text x="315" y="92">Crystalline vs. amorphous</text><text x="327" y="112" fill="#5d6470" font-size="12">local FFT of TEM images</text>
+            <text x="315" y="140">Twins, La-poor regions</text><text x="327" y="160" fill="#5d6470" font-size="12">STEM-EDS</text>
+            <text x="315" y="186">Li / Ti ratio <tspan fill="#5d6470" font-size="12">(ICP)</tspan></text>
+            <rect x="580" y="30" width="230" height="170" rx="12" fill="#f5f0f8" stroke="#7b5aa6"/>
+            <text x="695" y="58" text-anchor="middle" font-weight="600" fill="#7b5aa6">Transport</text>
+            <text x="600" y="92">Ionic conductivity</text><text x="600" y="116">Activation energy</text>
+            <text x="612" y="140" fill="#5d6470" font-size="12">temperature-dependent EIS</text>
+            <text x="600" y="172">Electronic conductivity</text>
+            <path d="M246 115 H284" stroke="#5d6470" stroke-width="2" marker-end="url(#a1)"/>
+            <path d="M531 115 H569" stroke="#5d6470" stroke-width="2" marker-end="url(#a1)"/>
+            <defs><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5d6470"/></marker></defs>
+          </g>
+        </svg>
+      </div>
+      <figcaption>The workflow: every change in growth is traced through a measured change in the film before it is
+      linked to conductivity.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>What I did</h2>
+    <p>I mapped six pulsed-laser-deposition parameters to find where single-crystal, La-ordered LLTO forms, and what
+    each one trades off.</p>
+    <table>
+      <tr><th>Parameter</th><th>Range explored</th><th>What it controls</th></tr>
+      <tr><td>Target Li excess</td><td>15 – 200%</td><td>Offsets Li lost in the plume and from the hot film; too much gives Li-rich secondary phases</td></tr>
+      <tr><td>O₂ pressure</td><td>75 – 200 mTorr</td><td>Plume size, deposition rate and cation ratio</td></tr>
+      <tr><td>Laser fluence</td><td>2.5 – 4.5 J cm⁻²</td><td>Ablated mass and kinetic energy; high fluence roughens the surface</td></tr>
+      <tr><td>Target–substrate distance</td><td>3 – 5 cm</td><td>Droplets and surface smoothness</td></tr>
+      <tr><td>Repetition rate</td><td>1 – 5 Hz</td><td>Time for adatoms to find a common orientation; fast pulsing seeds twin domains</td></tr>
+      <tr><td>Substrate temperature</td><td>600 – 800 °C</td><td>Adatom diffusion length and ordering, against Li loss</td></tr>
+    </table>
+    <ul>
+      <li>Quantified crystallinity beyond what XRD can show, by local FFT mapping of TEM images.</li>
+      <li>Imaged residual defects (twin domains, La-poor columns) by STEM-EDS.</li>
+      <li>Measured Li/Ti by ICP and ionic and electronic conductivity by temperature-dependent impedance spectroscopy.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Key findings</h2>
+    <h3>1 · Crystallization, not Li content alone, sets the conductivity</h3>
+    <p>Between 600 and 700 °C the film crystallizes abruptly and its ionic conductivity jumps by roughly three orders
+    of magnitude, even though Li/Ti falls in the same step. Films that both look fully crystalline by XRD still differ:
+    the amorphous fraction drops from 37% at 660 °C to 6% at 700 °C, and the conductivity follows. The best films reach
+    about 2.4 × 10⁻⁵ S cm⁻¹ at room temperature with an activation energy of 0.36 eV.</p>
+
+    <h3>2 · Not every defect costs the same</h3>
+    <figure>
+      <div class="fig">
+        <svg viewBox="0 0 820 210" role="img" aria-labelledby="t2">
+          <title id="t2">Single-domain film as reference, twin domains cost about ten times in conductivity, La-poor regions cost nothing</title>
+          <g font-family="Inter, system-ui, sans-serif" font-size="14" fill="#1d1f23">
+            <g transform="translate(10,10)">
+              <rect width="250" height="190" rx="12" fill="#f6f8fa" stroke="#c9d3dd"/>
+              <text x="125" y="30" text-anchor="middle" font-weight="600">Single domain</text>
+              <g stroke="#2f6fa8" stroke-width="2">
+                <line x1="40" y1="60" x2="210" y2="60"/><line x1="40" y1="80" x2="210" y2="80"/>
+                <line x1="40" y1="100" x2="210" y2="100"/><line x1="40" y1="120" x2="210" y2="120"/></g>
+              <text x="125" y="160" text-anchor="middle" fill="#5d6470">reference</text>
+              <text x="125" y="180" text-anchor="middle" font-weight="600" fill="#2f6fa8">σ ≈ 2 × 10⁻⁵ S cm⁻¹</text>
+            </g>
+            <g transform="translate(285,10)">
+              <rect width="250" height="190" rx="12" fill="#fbf3f2" stroke="#e2c4c0"/>
+              <text x="125" y="30" text-anchor="middle" font-weight="600">Twin domains</text>
+              <g stroke="#2f6fa8" stroke-width="2">
+                <line x1="40" y1="60" x2="120" y2="60"/><line x1="40" y1="80" x2="120" y2="80"/>
+                <line x1="40" y1="100" x2="120" y2="100"/><line x1="40" y1="120" x2="120" y2="120"/>
+                <line x1="140" y1="55" x2="140" y2="125"/><line x1="160" y1="55" x2="160" y2="125"/>
+                <line x1="180" y1="55" x2="180" y2="125"/><line x1="200" y1="55" x2="200" y2="125"/></g>
+              <line x1="130" y1="50" x2="130" y2="130" stroke="#c0392b" stroke-width="3" stroke-dasharray="5 4"/>
+              <text x="125" y="160" text-anchor="middle" fill="#5d6470">La-rich plane blocks Li⁺</text>
+              <text x="125" y="180" text-anchor="middle" font-weight="600" fill="#c0392b">~10× lower σ</text>
+            </g>
+            <g transform="translate(560,10)">
+              <rect width="250" height="190" rx="12" fill="#f2f8f3" stroke="#c4dcc9"/>
+              <text x="125" y="30" text-anchor="middle" font-weight="600">La-poor regions</text>
+              <g stroke="#2f6fa8" stroke-width="2">
+                <line x1="40" y1="60" x2="210" y2="60"/><line x1="40" y1="80" x2="210" y2="80"/>
+                <line x1="40" y1="100" x2="210" y2="100"/><line x1="40" y1="120" x2="210" y2="120"/></g>
+              <rect x="105" y="52" width="40" height="76" fill="#3c8c5a" opacity="0.18"/>
+              <text x="125" y="160" text-anchor="middle" fill="#5d6470">lattice stays continuous</text>
+              <text x="125" y="180" text-anchor="middle" font-weight="600" fill="#3c8c5a">no loss in σ</text>
+            </g>
+          </g>
+        </svg>
+      </div>
+      <figcaption>Schematic of the three film types observed by STEM. Lines stand for the La-ordered layers along
+      which Li⁺ moves fastest.</figcaption>
+    </figure>
+    <p>Twin domains, seeded by fast pulsing, put La-rich planes across the conduction path and behave like grain
+    boundaries, cutting conductivity about tenfold. La-poor regions, by contrast, keep the lattice continuous and leave
+    conductivity unchanged.</p>
+    <p class="note">Practical rule from this work: crystallize first, then restore Li. Li loss can be compensated
+    afterwards; poor crystallinity and twin boundaries cannot.</p>
+  </section>
+
+  <section>
+    <h2>Output &amp; team</h2>
+    <p><strong>H. Choi</strong>, C. S. Chang, H. D. Kwak, H. S. Kum, M. Moon, J. Kim, Y. S. Lee, “Local structural order
+    and transport in epitaxial lithium lanthanum titanate thin films,” <em>J. Mater. Chem. A</em>, under review.</p>
+    <p class="meta">Figures with measured data will be added after publication.</p>
+  </section>
+  <section class="next" style="border-bottom:0">
+    <a href="../index.html#research">← All research</a>
+    <a href="cathode-interface.html">Next: cathode/electrolyte interfaces →</a>
+  </section>
+  </main>
+  <footer>© 2026 Hanseul Choi</footer>
+</div>
+</body>
+</html>
