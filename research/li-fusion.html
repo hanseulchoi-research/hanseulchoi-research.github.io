@@ -9,6 +9,15 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="research.css">
+<style>
+  .lang-switch { position: fixed; right: 16px; bottom: 16px; z-index: 50; display: flex; align-items: center; gap: 2px;
+    background: #ffffff; border: 1px solid #e4e1db; border-radius: 999px; padding: 4px;
+    box-shadow: 0 4px 14px rgba(0,0,0,.12); font: 600 14px/1 Inter, "Noto Sans KR", system-ui, sans-serif; }
+  .lang-switch a, .lang-switch span { display: block; padding: 8px 12px; border-radius: 999px; text-decoration: none; }
+  .lang-switch a { color: #5d6470; }
+  .lang-switch a:hover { background: #e6eff6; color: #1f5f8b; text-decoration: none; }
+  .lang-switch span { background: #1f5f8b; color: #ffffff; }
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -135,5 +144,6 @@
   </main>
   <footer>© 2026 Hanseul Choi</footer>
 </div>
+<nav class="lang-switch" aria-label="Language"><span>EN</span><a href="../ko/research/li-fusion.html" lang="ko">한국어</a></nav>
 </body>
 </html>

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>에피택셜 LLTO 이온 전도</title>
+<meta name="description" content="에피택셜 LLTO 박막에서 결정성·결함·Li 손실이 이온 전도에 미치는 영향 — 최한슬.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../research/research.css">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  html[lang="ko"] body { font-family: Inter, "Noto Sans KR", system-ui, sans-serif; word-break: keep-all; }
+  html[lang="ko"] h1, html[lang="ko"] h2 { font-family: "Source Serif 4", "Noto Serif KR", Georgia, serif; }
+</style>
+<style>
+  .lang-switch { position: fixed; right: 16px; bottom: 16px; z-index: 50; display: flex; align-items: center; gap: 2px;
+    background: #ffffff; border: 1px solid #e4e1db; border-radius: 999px; padding: 4px;
+    box-shadow: 0 4px 14px rgba(0,0,0,.12); font: 600 14px/1 Inter, "Noto Sans KR", system-ui, sans-serif; }
+  .lang-switch a, .lang-switch span { display: block; padding: 8px 12px; border-radius: 999px; text-decoration: none; }
+  .lang-switch a { color: #5d6470; }
+  .lang-switch a:hover { background: #e6eff6; color: #1f5f8b; text-decoration: none; }
+  .lang-switch span { background: #1f5f8b; color: #ffffff; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><a href="../index.html#research">← 최한슬 · 연구</a></nav>
+
+  <header>
+    <div class="kicker">이온 전도 · 학위논문 1장</div>
+    <h1>에피택셜 LLTO 박막의 성장, 결함, Li 손실</h1>
+    <p class="meta">2019 – 2026 · 박사 연구, MIT·연세대·서울대 물리천문학부 공동연구 ·
+      <span class="status">J. Mater. Chem. A 심사 중</span></p>
+    <div class="stats">
+      <div class="stat"><b>6</b><span>하나의 공정 범위로 정리한 증착 변수</span></div>
+      <div class="stat"><b>37% → 6%</b><span>비정질 비율, 660 → 700 °C 성장</span></div>
+      <div class="stat"><b>2–3 자릿수</b><span>결정화에 따른 이온전도도 증가</span></div>
+      <div class="stat"><b>~10배</b><span>쌍정 도메인으로 인한 전도도 감소</span></div>
+    </div>
+  </header>
+
+  <main>
+  <section>
+    <h2>왜 이 연구인가</h2>
+    <p>페로브스카이트 Li<sub>3x</sub>La<sub>2/3−x</sub>TiO<sub>3</sub>(LLTO)는 결정립 내부에서 약 10⁻³ S cm⁻¹의
+    리튬 이온 전도도를 보여, 산화물 중 가장 높은 수준에 속합니다. 그러나 소결체에서는 Li와 La가 결핍된 결정립계가 전체
+    전도도를 약 10⁻⁵ S cm⁻¹까지 떨어뜨리기 때문에, 소재 자체의 성능을 가늠하기 어렵습니다.</p>
+    <p>박막은 이 모호함을 없애 줄 것 같지만 새로운 문제가 생깁니다. LLTO를 결정화하는 데 필요한 온도에서 휘발성
+    리튬이 막에서 빠져나가, 결정화와 Li 손실이 같은 단계에서 함께 일어납니다. 그래서 막의 성능 차이를 어느 쪽으로도
+    설명할 수 있게 됩니다. 기존 연구는 변수 하나나 기판 하나만 바꿔 보았기 때문에, 하나의 잘 정의된 박막 시스템 안에서
+    두 효과를 분리한 적이 없었습니다.</p>
+  </section>
+
+  <section>
+    <h2>아이디어</h2>
+    <p>격자가 맞는 SrTiO₃(001) 위에 LLTO를 에피택셜로 성장시켜 결정립계가 전혀 없는 막을 만들고, 이를 깨끗한
+    플랫폼으로 씁니다. 성장 조건을 의도적으로 바꾸고, 막에서 무엇이 바뀌었는지(결정성, 결함, Li 함량)를 먼저 측정한 뒤,
+    각각이 전도도를 얼마나 움직이는지를 따집니다.</p>
+    <figure>
+      <div class="fig">
+        <svg viewBox="0 0 820 230" role="img" aria-labelledby="t1">
+          <title id="t1">성장 조건에서 막 구조를 거쳐 이온 전도도로 이어지는 연구 흐름</title>
+          <g font-family="Inter, 'Noto Sans KR', system-ui, sans-serif" font-size="14" fill="#1d1f23">
+            <rect x="10" y="30" width="230" height="170" rx="12" fill="#eef3f8" stroke="#2f6fa8"/>
+            <text x="125" y="58" text-anchor="middle" font-weight="600" fill="#2f6fa8">성장 (PLD)</text>
+            <text x="30" y="88">타깃 Li 과잉량</text><text x="30" y="110">산소 분압</text>
+            <text x="30" y="132">레이저 에너지 밀도</text><text x="30" y="154">타깃–기판 거리</text>
+            <text x="30" y="176">반복률 · 기판 온도</text>
+            <rect x="295" y="30" width="230" height="170" rx="12" fill="#f1f6ef" stroke="#3c8c5a"/>
+            <text x="410" y="58" text-anchor="middle" font-weight="600" fill="#3c8c5a">막 구조</text>
+            <text x="315" y="92">결정질 vs. 비정질</text><text x="327" y="112" fill="#5d6470" font-size="12">TEM 이미지 국소 FFT</text>
+            <text x="315" y="140">쌍정, La 결핍 영역</text><text x="327" y="160" fill="#5d6470" font-size="12">STEM-EDS</text>
+            <text x="315" y="186">Li / Ti 비 <tspan fill="#5d6470" font-size="12">(ICP)</tspan></text>
+            <rect x="580" y="30" width="230" height="170" rx="12" fill="#f5f0f8" stroke="#7b5aa6"/>
+            <text x="695" y="58" text-anchor="middle" font-weight="600" fill="#7b5aa6">이온 전도</text>
+            <text x="600" y="92">이온전도도</text><text x="600" y="116">활성화 에너지</text>
+            <text x="612" y="140" fill="#5d6470" font-size="12">온도별 EIS</text>
+            <text x="600" y="172">전자전도도</text>
+            <path d="M246 115 H284" stroke="#5d6470" stroke-width="2" marker-end="url(#a1)"/>
+            <path d="M531 115 H569" stroke="#5d6470" stroke-width="2" marker-end="url(#a1)"/>
+            <defs><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5d6470"/></marker></defs>
+          </g>
+        </svg>
+      </div>
+      <figcaption>연구 흐름: 성장 조건의 변화는 반드시 측정된 막의 변화를 거쳐 전도도와 연결합니다.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>수행한 일</h2>
+    <p>펄스 레이저 증착 변수 6개를 체계적으로 바꿔, 단결정이면서 La가 정렬된 LLTO가 형성되는 조건과 각 변수의
+    trade-off를 정리했습니다.</p>
+    <table>
+      <tr><th>변수</th><th>탐색 범위</th><th>영향</th></tr>
+      <tr><td>타깃 Li 과잉량</td><td>15 – 200%</td><td>플룸과 고온의 막에서 빠져나가는 Li를 보충. 너무 많으면 Li-rich 2차상 형성</td></tr>
+      <tr><td>산소 분압</td><td>75 – 200 mTorr</td><td>플룸 크기, 증착 속도, 양이온 조성비</td></tr>
+      <tr><td>레이저 에너지 밀도</td><td>2.5 – 4.5 J cm⁻²</td><td>어블레이션 양과 운동 에너지. 높으면 표면이 거칠어짐</td></tr>
+      <tr><td>타깃–기판 거리</td><td>3 – 5 cm</td><td>드롭렛과 표면 평탄도</td></tr>
+      <tr><td>반복률</td><td>1 – 5 Hz</td><td>흡착 원자가 같은 방향으로 정렬할 시간. 빠르면 쌍정 도메인이 생김</td></tr>
+      <tr><td>기판 온도</td><td>600 – 800 °C</td><td>흡착 원자 확산 거리와 정렬도, 그리고 Li 손실과의 균형</td></tr>
+    </table>
+    <ul>
+      <li>XRD로는 보이지 않는 결정성 차이를 TEM 이미지의 국소 FFT 매핑으로 정량화했습니다.</li>
+      <li>남아 있는 결함(쌍정 도메인, La 결핍 기둥)을 STEM-EDS로 관찰했습니다.</li>
+      <li>Li/Ti 비는 ICP로, 이온·전자 전도도는 온도별 임피던스 분광법으로 측정했습니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>주요 결과</h2>
+    <h3>1 · 전도도를 정하는 것은 Li 함량만이 아니라 결정화</h3>
+    <p>600–700 °C 사이에서 막이 급격히 결정화되며 이온전도도가 약 세 자릿수 증가합니다. 같은 단계에서 Li/Ti 비는
+    오히려 줄어듭니다. XRD로는 둘 다 완전히 결정질로 보이는 막도 서로 다릅니다. 비정질 비율이 660 °C의 37%에서 700 °C의
+    6%로 줄고, 전도도도 이를 따라갑니다. 가장 좋은 막은 상온에서 약 2.4 × 10⁻⁵ S cm⁻¹, 활성화 에너지 0.36 eV를
+    보입니다.</p>
+
+    <h3>2 · 결함마다 치르는 비용이 다름</h3>
+    <figure>
+      <div class="fig">
+        <svg viewBox="0 0 820 210" role="img" aria-labelledby="t2">
+          <title id="t2">단일 도메인은 기준, 쌍정 도메인은 전도도 약 10배 감소, La 결핍 영역은 손실 없음</title>
+          <g font-family="Inter, 'Noto Sans KR', system-ui, sans-serif" font-size="14" fill="#1d1f23">
+            <g transform="translate(10,10)">
+              <rect width="250" height="190" rx="12" fill="#f6f8fa" stroke="#c9d3dd"/>
+              <text x="125" y="30" text-anchor="middle" font-weight="600">단일 도메인</text>
+              <g stroke="#2f6fa8" stroke-width="2">
+                <line x1="40" y1="60" x2="210" y2="60"/><line x1="40" y1="80" x2="210" y2="80"/>
+                <line x1="40" y1="100" x2="210" y2="100"/><line x1="40" y1="120" x2="210" y2="120"/></g>
+              <text x="125" y="160" text-anchor="middle" fill="#5d6470">기준</text>
+              <text x="125" y="180" text-anchor="middle" font-weight="600" fill="#2f6fa8">σ ≈ 2 × 10⁻⁵ S cm⁻¹</text>
+            </g>
+            <g transform="translate(285,10)">
+              <rect width="250" height="190" rx="12" fill="#fbf3f2" stroke="#e2c4c0"/>
+              <text x="125" y="30" text-anchor="middle" font-weight="600">쌍정 도메인</text>
+              <g stroke="#2f6fa8" stroke-width="2">
+                <line x1="40" y1="60" x2="120" y2="60"/><line x1="40" y1="80" x2="120" y2="80"/>
+                <line x1="40" y1="100" x2="120" y2="100"/><line x1="40" y1="120" x2="120" y2="120"/>
+                <line x1="140" y1="55" x2="140" y2="125"/><line x1="160" y1="55" x2="160" y2="125"/>
+                <line x1="180" y1="55" x2="180" y2="125"/><line x1="200" y1="55" x2="200" y2="125"/></g>
+              <line x1="130" y1="50" x2="130" y2="130" stroke="#c0392b" stroke-width="3" stroke-dasharray="5 4"/>
+              <text x="125" y="160" text-anchor="middle" fill="#5d6470">La-rich 면이 Li⁺ 이동을 막음</text>
+              <text x="125" y="180" text-anchor="middle" font-weight="600" fill="#c0392b">σ 약 10배 감소</text>
+            </g>
+            <g transform="translate(560,10)">
+              <rect width="250" height="190" rx="12" fill="#f2f8f3" stroke="#c4dcc9"/>
+              <text x="125" y="30" text-anchor="middle" font-weight="600">La 결핍 영역</text>
+              <g stroke="#2f6fa8" stroke-width="2">
+                <line x1="40" y1="60" x2="210" y2="60"/><line x1="40" y1="80" x2="210" y2="80"/>
+                <line x1="40" y1="100" x2="210" y2="100"/><line x1="40" y1="120" x2="210" y2="120"/></g>
+              <rect x="105" y="52" width="40" height="76" fill="#3c8c5a" opacity="0.18"/>
+              <text x="125" y="160" text-anchor="middle" fill="#5d6470">격자가 연속적으로 유지됨</text>
+              <text x="125" y="180" text-anchor="middle" font-weight="600" fill="#3c8c5a">σ 손실 없음</text>
+            </g>
+          </g>
+        </svg>
+      </div>
+      <figcaption>STEM으로 관찰한 세 가지 막 유형의 모식도. 선은 Li⁺가 가장 빠르게 이동하는 La 정렬층을 나타냅니다.</figcaption>
+    </figure>
+    <p>빠른 펄스 반복으로 생긴 쌍정 도메인은 전도 경로를 가로지르는 La-rich 면을 만들어 결정립계처럼 작용하고,
+    전도도를 약 10배 떨어뜨립니다. 반면 La 결핍 영역은 격자가 연속적으로 유지되어 전도도에 영향을 주지 않습니다.</p>
+    <p class="note">이 연구에서 얻은 실용적 원칙: 먼저 결정화하고, Li는 나중에 보충한다. Li 손실은 나중에 보상할 수 있지만,
+    낮은 결정성과 쌍정 경계는 되돌릴 수 없습니다.</p>
+  </section>
+
+  <section>
+    <h2>성과 · 공동연구</h2>
+    <p><strong>H. Choi</strong>, C. S. Chang, H. D. Kwak, H. S. Kum, M. Moon, J. Kim, Y. S. Lee, “Local structural order
+    and transport in epitaxial lithium lanthanum titanate thin films,” <em>J. Mater. Chem. A</em>, 심사 중.</p>
+    <p class="meta">측정 데이터 그림은 논문 게재 후 추가할 예정입니다.</p>
+  </section>
+  <section class="next" style="border-bottom:0">
+    <a href="../index.html#research">← 전체 연구</a>
+    <a href="cathode-interface.html">다음: 양극/전해질 계면 →</a>
+  </section>
+  </main>
+  <footer>© 2026 Hanseul Choi</footer>
+</div>
+<nav class="lang-switch" aria-label="언어"><a href="../../research/llto-epitaxy.html" lang="en">EN</a><span>한국어</span></nav>
+</body>
+</html>

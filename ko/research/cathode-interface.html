@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>양극–LLTO 계면</title>
+<meta name="description" content="공정 경로와 양극 조성이 LLTO와 층상 산화물 양극 사이의 상호확산과 계면 저항을 어떻게 정하는가 — 최한슬.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../research/research.css">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  html[lang="ko"] body { font-family: Inter, "Noto Sans KR", system-ui, sans-serif; word-break: keep-all; }
+  html[lang="ko"] h1, html[lang="ko"] h2 { font-family: "Source Serif 4", "Noto Serif KR", Georgia, serif; }
+</style>
+<style>
+  .lang-switch { position: fixed; right: 16px; bottom: 16px; z-index: 50; display: flex; align-items: center; gap: 2px;
+    background: #ffffff; border: 1px solid #e4e1db; border-radius: 999px; padding: 4px;
+    box-shadow: 0 4px 14px rgba(0,0,0,.12); font: 600 14px/1 Inter, "Noto Sans KR", system-ui, sans-serif; }
+  .lang-switch a, .lang-switch span { display: block; padding: 8px 12px; border-radius: 999px; text-decoration: none; }
+  .lang-switch a { color: #5d6470; }
+  .lang-switch a:hover { background: #e6eff6; color: #1f5f8b; text-decoration: none; }
+  .lang-switch span { background: #1f5f8b; color: #ffffff; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><a href="../index.html#research">← 최한슬 · 연구</a></nav>
+
+  <header>
+    <div class="kicker">계면 · 학위논문 2장</div>
+    <h1>층상 산화물 양극 아래에서 LLTO에 일어나는 일</h1>
+    <p class="meta">2020 – 2026 · 박사 연구, 삼성종합기술원 지원 · MRS Fall Meeting 2022 구두 발표 ·
+      <span class="status">논문 준비 중</span></p>
+    <div class="stats">
+      <div class="stat"><b>5–10배</b><span>LCO 대비 NMC의 낮은 계면 저항</span></div>
+      <div class="stat"><b>~37 vs ~11 nm</b><span>400 °C에서 Co 대 Ni/Mn 혼합 깊이</span></div>
+      <div class="stat"><b>≤500 °C</b><span>LCO/LLTO의 열처리 허용 범위</span></div>
+      <div class="stat"><b>25–300 °C</b><span>계면 저항 측정 온도 범위</span></div>
+    </div>
+  </header>
+
+  <main>
+  <section>
+    <h2>왜 이 연구인가</h2>
+    <p>산화물 전고체전지는 좋은 접촉을 얻기 위해 보통 양극과 산화물 전해질을 함께 가열해야 합니다(공소결이나 증착
+    과정). LLTO는 양극 전위에서 안정하기 때문에 LiCoO₂나 NMC와 잘 맞는 짝처럼 보입니다. 그러나 전기화학적 안정성이
+    고온에서의 화학적 안정성까지 보장하지는 않습니다. 양이온이 계면을 넘어 확산하고, 그렇게 생긴 층이 Li⁺ 이동을 막을
+    수 있습니다.</p>
+    <p>기존 연구는 벌크 확산과 결정립계 확산이 섞이는 다결정 LLTO를 썼고, 이미 형성된 계면을 나중에 열처리했으며,
+    양극 종류를 같은 조건에서 비교하지 않았습니다. 그래서 어떤 공정 단계와 어떤 양극 원소가 실제로 손상을 일으키는지는
+    알 수 없었습니다.</p>
+  </section>
+
+  <section>
+    <h2>아이디어</h2>
+    <p>첫 번째 연구에서 만든 결정립계 없는 에피택셜 LLTO를 전해질로 쓰고, 그 위에 에피택셜 LCO나 NMC를 성장시킨 뒤
+    한 번에 하나씩만 바꿉니다. 바꾸는 것은 양극 조성, 그리고 열을 성장 중에 가하는지 성장 후에 가하는지입니다. 계면을
+    전기적으로 측정하기 위해 전도성 Nb 도핑 SrTiO₃ 위에 쌓았는데, 같은 에피택시를 유지하면서 하부 집전체 역할을 합니다.</p>
+    <figure>
+      <div class="fig">
+        <svg viewBox="0 0 820 250" role="img" aria-labelledby="t1">
+          <title id="t1">관통 방향 모델 셀: Au 상부 전극, 에피택셜 LCO 또는 NMC, 에피택셜 LLTO, 전도성 Nb:SrTiO3 기판</title>
+          <g font-family="Inter, 'Noto Sans KR', system-ui, sans-serif" font-size="14" fill="#1d1f23">
+            <rect x="60" y="30" width="260" height="22" fill="#d9b44a"/><text x="190" y="46" text-anchor="middle" font-weight="600">Au 상부 전극</text>
+            <rect x="60" y="52" width="260" height="44" fill="#9a9fa6"/><text x="190" y="79" text-anchor="middle" font-weight="600" fill="#fff">LCO 또는 NMC (에피택셜)</text>
+            <rect x="60" y="96" width="260" height="10" fill="#c0392b" opacity="0.55"/>
+            <rect x="60" y="106" width="260" height="56" fill="#f2cf7a"/><text x="190" y="139" text-anchor="middle" font-weight="600">LLTO (에피택셜, 결정립계 없음)</text>
+            <rect x="60" y="162" width="260" height="60" fill="#b9c3cf"/><text x="190" y="197" text-anchor="middle" font-weight="600">Nb:SrTiO₃ (하부 집전체)</text>
+            <path d="M330 101 H370" stroke="#c0392b" stroke-width="2"/><text x="376" y="98" fill="#c0392b" font-weight="600">관찰 대상</text><text x="376" y="116" fill="#c0392b" font-weight="600">계면</text>
+            <g transform="translate(470,30)">
+              <text x="0" y="16" font-weight="600">두 변수, 한 번에 하나씩</text>
+              <rect x="0" y="32" width="330" height="70" rx="10" fill="#f6f8fa" stroke="#c9d3dd"/>
+              <text x="14" y="56" font-weight="600">양극 조성</text>
+              <text x="14" y="80" fill="#5d6470">같은 온도에서 LCO vs. NMC</text>
+              <rect x="0" y="116" width="330" height="70" rx="10" fill="#f6f8fa" stroke="#c9d3dd"/>
+              <text x="14" y="140" font-weight="600">열 이력</text>
+              <text x="14" y="164" fill="#5d6470">성장 중 가열 vs. 후열처리</text>
+            </g>
+          </g>
+        </svg>
+      </div>
+      <figcaption>관통 방향 모델 셀. 전해질, 성장 온도, 형상은 같고 양극 또는 그 열 이력만 다릅니다.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>수행한 일</h2>
+    <ul>
+      <li>펄스 레이저 증착으로 LLTO 위에 LCO(104)와 NMC(104)를 에피택셜 성장시키는 조건을 확립했습니다.</li>
+      <li>고온에서 성장시킨 양극과, 저온에서 성장시킨 뒤 후열처리한 양극을 짝지어 준비했습니다.</li>
+      <li>온도별 임피던스 분광법(25–300 °C)으로 계면 면적 저항(ASR)을 측정하고, 등가회로 피팅으로 LLTO 벌크 반원과
+        계면 반원을 분리했습니다.</li>
+      <li>XPS 깊이 분석(Co 2p, Ti 2p, O 1s)과 ToF-SIMS로 계면의 화학 상태를, STEM-EDS로 국소 구조를 추적했습니다
+        (공동연구와 공용 장비 활용).</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>주요 결과</h2>
+    <h3>1 · 손상을 결정하는 것은 최고 온도가 아니라 열처리 경로</h3>
+    <figure>
+      <div class="fig">
+        <svg viewBox="0 0 820 230" role="img" aria-labelledby="t2">
+          <title id="t2">성장 중 가열은 좁고 결함을 따라가는 Co 경로를, 후열처리는 넓은 혼합층을 만든다</title>
+          <g font-family="Inter, 'Noto Sans KR', system-ui, sans-serif" font-size="14" fill="#1d1f23">
+            <g transform="translate(20,10)">
+              <text x="170" y="18" text-anchor="middle" font-weight="600">성장 중 가열</text>
+              <rect x="20" y="34" width="300" height="60" fill="#9a9fa6"/><text x="170" y="70" text-anchor="middle" fill="#fff" font-weight="600">양극</text>
+              <rect x="20" y="94" width="300" height="100" fill="#f2cf7a"/><text x="170" y="180" text-anchor="middle" font-weight="600">LLTO</text>
+              <g stroke="#2f5d8a" stroke-width="3"><line x1="80" y1="94" x2="84" y2="160"/><line x1="170" y1="94" x2="166" y2="150"/><line x1="255" y1="94" x2="259" y2="165"/></g>
+              <text x="170" y="214" text-anchor="middle" fill="#5d6470">Co가 선결함을 따라 이동: 좁고 국소적</text>
+            </g>
+            <g transform="translate(440,10)">
+              <text x="170" y="18" text-anchor="middle" font-weight="600">600 °C 후열처리</text>
+              <rect x="20" y="34" width="300" height="60" fill="#9a9fa6"/><text x="170" y="70" text-anchor="middle" fill="#fff" font-weight="600">양극</text>
+              <rect x="20" y="94" width="300" height="100" fill="#f2cf7a"/><text x="170" y="180" text-anchor="middle" font-weight="600">LLTO</text>
+              <rect x="20" y="78" width="300" height="56" fill="#2f5d8a" opacity="0.45"/>
+              <text x="170" y="112" text-anchor="middle" fill="#fff" font-weight="600">Co–La–Ti 혼합층</text>
+              <text x="170" y="214" text-anchor="middle" fill="#5d6470">넓은 면적에 걸친 상호확산</text>
+            </g>
+          </g>
+        </svg>
+      </div>
+      <figcaption>두 가지 손상 양상의 모식도. 국소 분석(STEM)과 넓은 면적 평균 분석(약 100 µm 영역의 XPS)은 같은 화학
+      현상을 서로 다른 길이 척도에서 봅니다.</figcaption>
+    </figure>
+    <p>300 °C와 600 °C에서 성장시킨 양극은 300 °C의 차이에도 Co, La, Ti 깊이 분포가 거의 같았습니다. 계면은 성장 중에
+    제한적인 혼합만 일으키며 형성되고, 고온 성장은 결함을 따라가는 좁은 Co 경로만 남깁니다. 반면 이미 형성된 계면을
+    600 °C에서 후열처리하면 La와 Ti가 양극 표면까지 올라오고 Co는 LLTO 깊숙이 침투해, 성장 직후보다 약 두 배 깊이
+    섞입니다. 따라서 LCO/LLTO의 열처리는 500 °C 이하로 제한해야 합니다.</p>
+
+    <h3>2 · LLTO에는 LCO보다 NMC가 훨씬 온화함</h3>
+    <p>같은 400 °C에서 LCO의 Co는 LLTO 속으로 약 37 nm 섞이지만, NMC의 Ni와 Mn은 약 11 nm 안에 머뭅니다. Ti 환원도
+    LCO 아래에서 계면과 LLTO 내부 모두 더 심해, 그 영역이 혼합 전도체가 되어 전자 누설 경로가 됩니다. 전기적으로도
+    NMC/LLTO 계면의 ASR이 25–300 °C 전 구간에서 LCO/LLTO보다 5–10배 낮습니다. Co 침투가 깊고 결정성 손실이 큰 계면일수록
+    저항이 큽니다.</p>
+    <p class="note">이 연구에서 얻은 실용적 원칙: 산화물 양극/전해질을 함께 공정할 때는 양극 화학 조성과 가열 순서를
+    먼저 정해야 합니다. 최고 온도보다, 이미 만들어진 계면을 다시 열처리하는지가 더 중요합니다.</p>
+  </section>
+
+  <section>
+    <h2>성과 · 공동연구</h2>
+    <p><strong>H. Choi</strong>, H. Kwak, M. Moon, S. Han, C. S. Chang, K. Kang, J. Kim, Y. S. Lee, “Interfacial
+    reactions and cation interdiffusion between LLTO and layered oxide cathodes,” 논문 준비 중.</p>
+    <p><strong>H. Choi</strong> et al., “Interdiffusion-induced cathode–electrolyte interface instability of
+    single-crystalline LLTO solid electrolyte,” MRS Fall Meeting, Boston, 2022 (구두).</p>
+    <p class="meta">측정 데이터 그림은 논문 게재 후 추가할 예정입니다.</p>
+  </section>
+  <section class="next" style="border-bottom:0">
+    <a href="llto-epitaxy.html">← 이전: 에피택셜 LLTO</a>
+    <a href="li-fusion.html">다음: 자립형 LLTO →</a>
+  </section>
+  </main>
+  <footer>© 2026 Hanseul Choi</footer>
+</div>
+<nav class="lang-switch" aria-label="언어"><a href="../../research/cathode-interface.html" lang="en">EN</a><span>한국어</span></nav>
+</body>
+</html>
