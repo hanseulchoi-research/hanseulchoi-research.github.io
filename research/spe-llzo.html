@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPE Adhesives for LLZO</title>
+<meta name="description" content="Ultra-thin in-situ polymerized solid polymer electrolyte adhesive layers for LLZO solid-electrolyte interfaces — Hanseul Choi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fbfaf8; --surface: #ffffff; --text: #1d1f23; --muted: #5d6470; --line: #e4e1db;
+    --accent: #1f5f8b; --accent-soft: #e6eff6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #14161a; --surface: #1c1f24; --text: #e8e9ec; --muted: #a3a9b4; --line: #2c3037;
+      --accent: #7fb6e0; --accent-soft: #1d2a36;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #14161a; --surface: #1c1f24; --text: #e8e9ec; --muted: #a3a9b4; --line: #2c3037;
+    --accent: #7fb6e0; --accent-soft: #1d2a36;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 16px/1.7 Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 0 16px; }
+  nav { padding: 24px 0 0; font-size: 15px; font-weight: 500; }
+  header { padding: 28px 0 32px; border-bottom: 1px solid var(--line); }
+  .kicker { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+  h1 { font: 600 36px/1.2 "Source Serif 4", Georgia, serif; margin: 8px 0 12px; letter-spacing: -0.01em; }
+  .meta { color: var(--muted); font-size: 15px; margin: 0; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 28px; }
+  .stat { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+  .stat b { display: block; font: 600 24px/1.2 "Source Serif 4", Georgia, serif; color: var(--accent); }
+  .stat span { font-size: 13px; color: var(--muted); line-height: 1.4; display: block; margin-top: 4px; }
+  section { padding: 36px 0; border-bottom: 1px solid var(--line); }
+  h2 { font: 600 24px/1.25 "Source Serif 4", Georgia, serif; margin: 0 0 14px; }
+  h3 { font-size: 17px; margin: 32px 0 8px; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 20px; }
+  li { margin-bottom: 4px; }
+
+  /* figures: always on a white card so plots read the same in light and dark */
+  figure { margin: 18px 0 8px; }
+  .fig { background: #fff; color: #1d1f23; border: 1px solid var(--line); border-radius: 10px; padding: 14px; }
+  .grid { display: grid; gap: 14px; align-items: end; }
+  .g2 { grid-template-columns: repeat(2, 1fr); }
+  .g3 { grid-template-columns: repeat(3, 1fr); }
+  .g-pre { grid-template-columns: 0.42fr 1fr; align-items: center; }
+  .panel { min-width: 0; }
+  .panel img { display: block; width: 100%; height: auto; }
+  .label { font-size: 13px; font-weight: 600; margin-bottom: 6px; color: #1d1f23; }
+  .label .sub { font-weight: 400; color: #5d6470; }
+  .stack > .panel + .panel { margin-top: 12px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: #1d1f23; margin-bottom: 8px; }
+  .legend i { display: inline-block; width: 18px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: 6px; }
+  figcaption { font-size: 14px; color: var(--muted); margin-top: 8px; line-height: 1.5; }
+  .two { display: grid; grid-template-columns: 1fr 1.4fr; gap: 18px; align-items: start; }
+  .note { background: var(--accent-soft); border-radius: 10px; padding: 14px 16px; font-size: 15px; }
+  footer { padding: 28px 0 48px; color: var(--muted); font-size: 14px; }
+  @media (max-width: 720px) {
+    h1 { font-size: 28px; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .two, .g3 { grid-template-columns: 1fr; }
+    .g2.keep { grid-template-columns: repeat(2, 1fr); }
+    .g2:not(.keep) { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><a href="../index.html#research">← Hanseul Choi · Research</a></nav>
+
+  <header>
+    <div class="kicker">Oxide solid-electrolyte interfaces</div>
+    <h1>Ultra-thin, in-situ polymerized polymer electrolyte adhesives for LLZO interfaces</h1>
+    <p class="meta">2025 – 2026 · Supported by the Samsung Science &amp; Technology Foundation ·
+      Presented at the KIEEME Summer Conference 2026 (poster)</p>
+    <div class="stats">
+      <div class="stat"><b>~77%</b><span>lower Li|LLZTO interfacial resistance</span></div>
+      <div class="stat"><b>0.6 → 1.9</b><span>critical current density (mA cm⁻²)</span></div>
+      <div class="stat"><b>&gt;160 h</b><span>stable Li plating/stripping at 25 °C</span></div>
+      <div class="stat"><b>&lt;2 µm</b><span>adhesive layer thickness</span></div>
+    </div>
+  </header>
+
+  <main>
+  <section>
+    <h2>Why</h2>
+    <p>Garnet LLZO is attractive for all-solid-state batteries: it is stable against lithium metal and conducts Li⁺
+    well in the bulk. But it is a rigid ceramic. Against another solid, a cathode or a lithium foil, it touches only at
+    points, and that poor solid–solid contact shows up as a large interfacial resistance and early lithium dendrite
+    failure.</p>
+    <p>A soft, ion-conducting interlayer can fill that gap, but the usual polymer interlayers are 20–50 µm thick, which
+    costs energy density, and PEO-based electrolytes need to run above about 60 °C to conduct well enough.</p>
+  </section>
+
+  <section>
+    <h2>Idea</h2>
+    <p>Instead of laminating a pre-made polymer film, let a <strong>liquid</strong> wet the interface first and then
+    turn it into a solid in place. A low-viscosity precursor (succinonitrile, LiTFSI, ethyl acrylate monomer, EGDMA
+    crosslinker and AIBN initiator) flows into the cathode/LLZO contact region and the cathode pores. Thermal
+    polymerization at 65 °C for 24 h then forms a solvent-free solid polymer electrolyte (SPE) that bonds the two
+    solids. Removing the excess precursor before curing keeps the adhesive layer below 2 µm.</p>
+    <figure>
+      <div class="fig grid g-pre">
+        <div class="panel"><img src="img/spe-precursor.png" alt="Precursor components: succinonitrile, LiTFSI, ethyl acrylate, EGDMA crosslinker and AIBN initiator, mixed into a precursor solution"></div>
+        <div class="panel"><img src="img/spe-process.png" alt="Li metal / LLZTO / cathode composite stack wetted by the blue liquid precursor, then thermally polymerized at 65 °C for 24 hours into a solid interlayer"></div>
+      </div>
+      <figcaption>Precursor chemistry (left) and the in-situ process (right): the liquid fills the LLZTO/cathode
+      interface and is cured in place.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>What I did</h2>
+    <div class="two">
+      <ul>
+        <li>Synthesized dense (~95%) LLZTO pellets with a room-temperature ionic conductivity of
+          3.78 × 10⁻⁴ S cm⁻¹.</li>
+        <li>Formed the in-situ SPE (≈0.9 mS cm⁻¹ at room temperature) on LLZTO pellets and LLZO films.</li>
+        <li>Imaged the interface by cross-sectional SEM and EDS mapping.</li>
+        <li>Built Li|Li symmetric cells and LFP|Li full cells and tested them at 25 °C with impedance
+          spectroscopy, critical-current-density ramps and long-term cycling.</li>
+      </ul>
+      <figure style="margin-top:0">
+        <div class="fig grid g2 keep">
+          <div class="panel"><div class="label">XRD <span class="sub">vs. LLZTO PDF #45-0109</span></div>
+            <img src="img/spe-xrd.png" alt="XRD pattern of the LLZTO pellet matching the reference cubic garnet pattern"></div>
+          <div class="panel"><div class="label">Li | LLZTO | Li <span class="sub">25 °C</span></div>
+            <img src="img/spe-pellet-eis.png" alt="Nyquist plot of a Li|LLZTO|Li cell at 25 °C"></div>
+        </div>
+        <figcaption>LLZTO pellet: phase-pure garnet and 3.78 × 10⁻⁴ S cm⁻¹ at 25 °C.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Key results</h2>
+
+    <h3>1 · The SPE anchors into the cathode in a thin, continuous layer</h3>
+    <p>The precursor soaks into the porous LFP cathode before curing, so the cured SPE locks the electrode and the
+    electrolyte together mechanically rather than just sitting between them. In cross-section, Fe (from LFP) marks the
+    cathode and S (from LiTFSI) marks a thin SPE band next to the LLZO.</p>
+    <figure>
+      <div class="fig grid g2">
+        <div class="panel"><div class="label">Al | LFP | SPE | LLZO film | Cu</div>
+          <img src="img/spe-sem-lfp.jpg" alt="Cross-sectional SEM of Al foil, LFP cathode infiltrated by SPE, and LLZO film on Cu foil"></div>
+        <div class="panel"><div class="label">Cu | LLZO | SPE | cathode</div>
+          <img src="img/spe-sem-cathode.jpg" alt="Cross-sectional SEM of Cu, LLZO film, thin SPE layer and cathode"></div>
+      </div>
+      <div class="fig grid g2 keep" style="margin-top:10px;max-width:620px">
+        <div class="panel"><div class="label">EDS: Fe K <span class="sub">(cathode)</span></div>
+          <img src="img/spe-eds-fe.png" alt="Fe EDS map showing the cathode region"></div>
+        <div class="panel"><div class="label">EDS: S K <span class="sub">(SPE, from LiTFSI)</span></div>
+          <img src="img/spe-eds-s.png" alt="S EDS map showing a thin bright SPE band"></div>
+      </div>
+      <figcaption>Cross-sectional SEM of two stacks and EDS maps of the cathode/SPE/LLZO interface.</figcaption>
+    </figure>
+
+    <h3>2 · Lower interfacial resistance and a three-fold higher critical current density</h3>
+    <p>In Li|LLZTO|Li symmetric cells, the SPE layer cut the interfacial resistance by about 77% and raised the
+    critical current density from 0.6 to 1.9 mA cm⁻², pushing dendrite-driven failure to much higher currents.</p>
+    <figure>
+      <div class="fig grid g2 keep" style="max-width:680px">
+        <div class="panel"><div class="label">Li | LLZTO | Li <span class="sub">(small arc: with SPE, same scale)</span></div>
+          <img src="img/spe-eis-bare.png" alt="Nyquist plot of the bare Li|LLZTO|Li cell with the much smaller SPE-coated cell arc overlaid"></div>
+        <div class="panel"><div class="label">Li | SPE-LLZTO | Li <span class="sub">(zoom)</span></div>
+          <img src="img/spe-eis-spe.png" alt="Nyquist plot of the Li|SPE-LLZTO|Li cell"></div>
+      </div>
+      <div class="fig stack" style="margin-top:10px">
+        <div class="panel"><div class="label">Li | LLZTO | Li — fails at <span style="color:#c0392b">0.6 mA cm⁻²</span></div>
+          <img src="img/spe-ccd-bare.png" alt="Critical current density ramp of the bare cell, with voltage spikes and failure near 0.6 mA per square centimeter"></div>
+        <div class="panel"><div class="label">Li | SPE-LLZTO | Li — stable up to <span style="color:#c0392b">1.9 mA cm⁻²</span></div>
+          <img src="img/spe-ccd-spe.png" alt="Critical current density ramp of the SPE-coated cell, stable to 1.9 mA per square centimeter"></div>
+      </div>
+      <figcaption>Impedance (top) and critical-current-density ramps (bottom; dashed: applied current) of bare and
+      SPE-coated symmetric cells.</figcaption>
+    </figure>
+
+    <h3>3 · Stable cycling at room temperature</h3>
+    <p>At 25 °C, 0.1 mA cm⁻² and 0.05 mAh cm⁻², the bare cell short-circuited after roughly 45 hours, while the
+    SPE-coated cell kept cycling for more than 160 hours.</p>
+    <figure>
+      <div class="fig">
+        <div class="legend"><span><i style="background:#1f6fb4"></i>Li | LLZTO | Li</span>
+          <span><i style="background:#7ab8e0"></i>Li | SPE-LLZTO | Li</span>
+          <span style="color:#5d6470">25 °C, coin cell, 0.1 mA cm⁻², 0.05 mAh cm⁻²</span></div>
+        <img src="img/spe-cycling.png" style="width:100%;height:auto;display:block" alt="Long-term Li plating/stripping: the bare cell short-circuits near 45 hours (voltage collapses to zero) while the SPE cell keeps cycling past 160 hours">
+      </div>
+      <figcaption>Long-term Li plating/stripping. The bare cell’s voltage collapses to zero (short circuit) near 45 h.</figcaption>
+    </figure>
+
+    <h3>4 · A room-temperature full cell that works</h3>
+    <p>Without the interlayer, the LFP|LLZTO|Li cell’s contact resistance was too high for it to run at all. With the
+    SPE, the resistance dropped by orders of magnitude and the cell cycled reversibly from 0.1C to 0.5C at 25 °C,
+    delivering about 140 mAh g⁻¹ at 0.1C.</p>
+    <figure>
+      <div class="fig grid g3">
+        <div class="panel"><div class="label">LFP | LLZTO | Li <span class="sub">25 °C</span></div>
+          <img src="img/spe-full-eis-bare.png" alt="Nyquist plot of LFP|LLZTO|Li at 25 °C with resistance in the hundreds of kilo-ohms"></div>
+        <div class="panel"><div class="label">LFP | SPE-LLZTO | Li <span class="sub">25 °C</span></div>
+          <img src="img/spe-full-eis-spe.png" alt="Nyquist plot of LFP|SPE-LLZTO|Li at 25 °C with resistance near 10 kilo-ohms"></div>
+        <div class="panel"><div class="label">LFP | SPE-LLZTO | Li <span class="sub">0.1C · 0.2C · 0.5C</span></div>
+          <img src="img/spe-full-rate.png" alt="Charge–discharge curves at 0.1C, 0.2C and 0.5C, about 140 mAh per gram at 0.1C"></div>
+      </div>
+      <figcaption>LFP|Li full cells at 25 °C: impedance without and with the SPE (note the kΩ scales), and rate
+      performance with the SPE (darkest: 0.1C).</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>Takeaway</h2>
+    <p class="note">A solvent-free, in-situ cured polymer layer under 2 µm thick is enough to turn a rigid, point-contact
+    oxide interface into a working room-temperature interface, without the thick interlayers or elevated temperatures
+    that polymer-based fixes usually need.</p>
+  </section>
+
+  <section>
+    <h2>Output &amp; team</h2>
+    <p><strong>H. Choi</strong>, S. Paik, C. Lim, M. Moon, H. Kwak, Y. S. Lee, “Ultra-thin lithium-conductive adhesives
+    via in-situ polymerization for improving electrode–electrolyte interfaces in all-solid-state batteries,”
+    KIEEME Summer Conference, 2026 (poster).</p>
+    <p class="meta">Energy Device and Nano-Engineering Laboratory, Department of Mechanical Engineering,
+    Seoul National University.</p>
+  </section>
+  </main>
+
+  <footer>© 2026 Hanseul Choi · <a href="../index.html">Back to overview</a></footer>
+</div>
+</body>
+</html>
